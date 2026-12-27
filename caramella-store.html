@@ -1,0 +1,2226 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>كراميلا ستور | للدباديب والمجّات والهدايا والأدوات المنزلية</title>
+    <meta
+      name="description"
+      content="متجر كراميلا ستور للدباديب والمجّات والهدايا وألعاب الأطفال والأدوات المنزلية — تصفح الكتالوج واحجز طلبك بسهولة عبر واتساب."
+    />
+    <meta name="theme-color" content="#E41E7B" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --pink: #e41e7b;
+        --pink-dark: #c21667;
+        --blush: #fcecf3;
+        --plum: #4f1331;
+        --cream: #fcf8f5;
+        --surface: #ffffff;
+        --border: #eadce2;
+        --border-strong: #dfc2cf;
+        --caramel: #9f6438;
+        --caramel-soft: #f7ece3;
+        --ink: #3f2430;
+        --muted: #6e5560;
+        --muted-light: #8d7680;
+        --green: #217a4b;
+        --green-dark: #19613b;
+        --green-soft: #edf8f2;
+        --font-display: "Cairo", "Tajawal", sans-serif;
+        --font-body: "Tajawal", "Cairo", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        font-family: var(--font-body);
+        background: var(--cream);
+        color: var(--ink);
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background: var(--cream);
+        color: var(--ink);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      h1, h2, h3, h4, .font-display {
+        font-family: var(--font-display);
+        margin: 0;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button, input, select, textarea {
+        font-family: inherit;
+      }
+
+      .tabular {
+        font-variant-numeric: tabular-nums;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1152px;
+        margin: 0 auto;
+        padding: 0 16px;
+      }
+
+      @media (min-width: 640px) {
+        .container {
+          padding: 0 24px;
+        }
+      }
+
+      /* Header */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background: rgba(252, 248, 245, 0.95);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .header-inner {
+        height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .brand svg,
+      .brand img {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        object-fit: cover;
+        flex-shrink: 0;
+      }
+
+      .brand-name {
+        font-family: var(--font-display);
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--plum);
+      }
+
+      .header-nav {
+        display: none;
+        align-items: center;
+        gap: 28px;
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--muted);
+      }
+
+      .header-nav a:hover {
+        color: var(--pink);
+      }
+
+      @media (min-width: 768px) {
+        .header-nav {
+          display: flex;
+        }
+      }
+
+      .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+
+      .btn-wa-top {
+        height: 40px;
+        width: 40px;
+        border-radius: 12px;
+        border: 1px solid #dceae2;
+        background: #fff;
+        color: var(--green);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 150ms ease;
+      }
+
+      .btn-wa-top:hover {
+        background: var(--green-soft);
+      }
+
+      .btn-wa-top span {
+        display: none;
+      }
+
+      @media (min-width: 640px) {
+        .btn-wa-top {
+          width: auto;
+          padding: 0 14px;
+        }
+        .btn-wa-top span {
+          display: inline;
+        }
+      }
+
+      .btn-cart-top {
+        height: 40px;
+        padding: 0 14px;
+        border-radius: 12px;
+        border: none;
+        background: var(--pink);
+        color: #fff;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: background 150ms ease;
+      }
+
+      .btn-cart-top:hover {
+        background: var(--pink-dark);
+      }
+
+      .btn-cart-label {
+        display: none;
+      }
+
+      @media (min-width: 640px) {
+        .btn-cart-label {
+          display: inline;
+        }
+      }
+
+      .cart-count {
+        min-width: 20px;
+        height: 20px;
+        padding: 0 5px;
+        border-radius: 999px;
+        background: #fff;
+        color: var(--pink);
+        font-size: 12px;
+        font-weight: 700;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      /* Hero */
+      .hero {
+        padding: 36px 0 44px;
+      }
+
+      .hero-grid {
+        display: grid;
+        gap: 28px;
+        align-items: center;
+      }
+
+      @media (min-width: 768px) {
+        .hero {
+          padding: 52px 0 58px;
+        }
+        .hero-grid {
+          grid-template-columns: 7fr 5fr;
+          gap: 40px;
+        }
+      }
+
+      .hero-kicker {
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--caramel);
+      }
+
+      .hero-title {
+        margin-top: 12px;
+        font-size: clamp(2rem, 4.5vw, 3.1rem);
+        font-weight: 700;
+        line-height: 1.22;
+        color: var(--plum);
+        text-wrap: balance;
+      }
+
+      .hero-desc {
+        margin-top: 16px;
+        max-width: 560px;
+        font-size: 16px;
+        line-height: 1.8;
+        color: var(--muted);
+      }
+
+      .hero-cta-row {
+        margin-top: 26px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 16px;
+      }
+
+      .btn-primary {
+        min-height: 46px;
+        padding: 0 28px;
+        border-radius: 12px;
+        border: none;
+        background: var(--pink);
+        color: #fff;
+        font-size: 14px;
+        font-weight: 700;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: background 150ms ease;
+      }
+
+      .btn-primary:hover {
+        background: var(--pink-dark);
+      }
+
+      .btn-primary:disabled {
+        background: #f2ecee;
+        color: var(--muted-light);
+        cursor: not-allowed;
+      }
+
+      .hero-link {
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--plum);
+        text-decoration: underline;
+        text-decoration-color: var(--border-strong);
+        text-underline-offset: 6px;
+        padding: 10px 4px;
+      }
+
+      .hero-link:hover {
+        color: var(--pink);
+        text-decoration-color: var(--pink);
+      }
+
+      .hero-card {
+        max-width: 380px;
+        margin: 0 auto;
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 18px 40px -24px rgba(79, 19, 49, 0.16);
+      }
+
+      .hero-logo-box {
+        aspect-ratio: 1 / 1;
+        width: 100%;
+        border-radius: 16px;
+        background: var(--blush);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+
+      .hero-logo-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        background: #fff;
+      }
+
+      /* Catalog */
+      .catalog-section {
+        border-top: 1px solid var(--border);
+        background: rgba(255, 255, 255, 0.65);
+        padding: 44px 0 56px;
+        scroll-margin-top: 72px;
+      }
+
+      .catalog-head {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      @media (min-width: 640px) {
+        .catalog-head {
+          flex-direction: row;
+          align-items: flex-end;
+          justify-content: space-between;
+        }
+      }
+
+      .catalog-title {
+        font-size: 26px;
+        font-weight: 700;
+        color: var(--plum);
+      }
+
+      .catalog-count {
+        margin-top: 4px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      .filter-bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        padding: 4px;
+        background: #f4ecef;
+        border-radius: 12px;
+      }
+
+      .filter-btn {
+        min-height: 36px;
+        padding: 0 16px;
+        border-radius: 9px;
+        border: none;
+        background: transparent;
+        color: var(--muted);
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: all 150ms ease;
+      }
+
+      .filter-btn:hover {
+        color: var(--plum);
+      }
+
+      .filter-btn.active {
+        background: #fff;
+        color: var(--pink);
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+      }
+
+      .products-grid {
+        margin-top: 28px;
+        display: grid;
+        gap: 24px;
+        grid-template-columns: 1fr;
+      }
+
+      @media (min-width: 640px) {
+        .products-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .products-grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      @media (min-width: 1280px) {
+        .products-grid {
+          grid-template-columns: repeat(4, 1fr);
+        }
+      }
+
+      .products-grid.single {
+        grid-template-columns: 1fr;
+        max-width: 360px;
+      }
+
+      .products-grid.pair {
+        max-width: 680px;
+      }
+
+      @media (min-width: 640px) {
+        .products-grid.pair {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      /* Card */
+      .product-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        overflow: hidden;
+        cursor: pointer;
+        transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+      }
+
+      .product-card:hover {
+        transform: translateY(-2px);
+        border-color: var(--border-strong);
+        box-shadow: 0 12px 28px -14px rgba(79, 19, 49, 0.16);
+      }
+
+      .card-media {
+        position: relative;
+        aspect-ratio: 1 / 1;
+        width: 100%;
+        background: #f9f3ef;
+        overflow: hidden;
+      }
+
+      .card-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 280ms ease;
+      }
+
+      .product-card:hover .card-media img {
+        transform: scale(1.03);
+      }
+
+      .media-fallback {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 16px;
+        text-align: center;
+        color: var(--caramel);
+        background: linear-gradient(135deg, #fcecf3, #fcf8f5, #f7ece3);
+        font-size: 13px;
+        font-weight: 600;
+      }
+
+      .paused-scrim {
+        position: absolute;
+        inset-inline: 0;
+        bottom: 0;
+        padding: 28px 12px 10px;
+        background: linear-gradient(to top, rgba(63, 36, 48, 0.78), transparent);
+        color: #fff;
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      .card-body {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        padding: 16px;
+      }
+
+      .card-meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px;
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      .meta-ondemand {
+        color: var(--caramel);
+        font-weight: 600;
+      }
+
+      .card-title {
+        margin-top: 6px;
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--plum);
+        line-height: 1.4;
+      }
+
+      .card-desc {
+        margin-top: 6px;
+        font-size: 14px;
+        line-height: 1.65;
+        color: var(--muted);
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+
+      .card-bottom {
+        margin-top: auto;
+        padding-top: 16px;
+      }
+
+      .price-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 8px;
+      }
+
+      .price-now {
+        font-family: var(--font-display);
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--pink);
+      }
+
+      .price-old {
+        font-size: 13px;
+        color: var(--muted-light);
+        text-decoration: line-through;
+      }
+
+      .price-save {
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--caramel);
+      }
+
+      .card-add-btn {
+        margin-top: 12px;
+        width: 100%;
+        min-height: 42px;
+        border-radius: 12px;
+        border: none;
+        background: var(--pink);
+        color: #fff;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 150ms ease;
+      }
+
+      .card-add-btn:hover {
+        background: var(--pink-dark);
+      }
+
+      .card-add-btn.added {
+        background: var(--green);
+      }
+
+      .card-add-btn:disabled {
+        background: #f2ecee;
+        color: var(--muted-light);
+        cursor: not-allowed;
+      }
+
+      /* Policy */
+      .policy-section {
+        border-top: 1px solid var(--border);
+        background: var(--cream);
+        padding: 48px 0;
+        scroll-margin-top: 72px;
+      }
+
+      .policy-grid {
+        margin-top: 24px;
+        display: grid;
+        gap: 20px;
+      }
+
+      @media (min-width: 768px) {
+        .policy-grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .policy-card {
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 20px;
+      }
+
+      .policy-card h3 {
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--plum);
+      }
+
+      .policy-card p {
+        margin-top: 8px;
+        font-size: 14px;
+        line-height: 1.75;
+        color: var(--muted);
+      }
+
+      /* Footer */
+      .site-footer {
+        margin-top: auto;
+        border-top: 1px solid var(--border);
+        background: #fff;
+        padding: 22px 0;
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        text-align: center;
+      }
+
+      @media (min-width: 640px) {
+        .footer-inner {
+          flex-direction: row;
+          justify-content: space-between;
+          text-align: right;
+        }
+      }
+
+      /* States */
+      .state-box {
+        margin-top: 28px;
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        background: #fff;
+        padding: 48px 20px;
+        text-align: center;
+      }
+
+      .state-box h3 {
+        font-size: 18px;
+        color: var(--plum);
+      }
+
+      .state-box p {
+        margin-top: 8px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      /* Overlay, Modal, Drawer */
+      .overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 60;
+        background: rgba(46, 18, 32, 0.5);
+        backdrop-filter: blur(2px);
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+      }
+
+      .overlay.hidden {
+        display: none;
+      }
+
+      @media (min-width: 640px) {
+        .overlay.modal-overlay {
+          align-items: center;
+          padding: 16px;
+        }
+      }
+
+      .modal-box {
+        position: relative;
+        width: 100%;
+        max-width: 700px;
+        max-height: 92vh;
+        background: #fff;
+        border-radius: 24px 24px 0 0;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.2);
+      }
+
+      @media (min-width: 640px) {
+        .modal-box {
+          border-radius: 18px;
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          max-height: 86vh;
+        }
+      }
+
+      .modal-media {
+        aspect-ratio: 1 / 1;
+        background: #f9f3ef;
+      }
+
+      @media (min-width: 640px) {
+        .modal-media {
+          aspect-ratio: auto;
+          height: 100%;
+        }
+      }
+
+      .modal-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .modal-content {
+        padding: 22px;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .icon-close {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        z-index: 5;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        border: none;
+        background: rgba(255, 255, 255, 0.94);
+        color: var(--plum);
+        font-size: 20px;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+      }
+
+      .drawer-overlay {
+        justify-content: flex-end;
+        align-items: stretch;
+      }
+
+      .drawer {
+        width: 100%;
+        max-width: 448px;
+        height: 100%;
+        background: #fff;
+        display: flex;
+        flex-direction: column;
+        box-shadow: -8px 0 36px rgba(46, 18, 32, 0.18);
+      }
+
+      .drawer-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 20px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .drawer-head h2 {
+        font-size: 18px;
+        color: var(--plum);
+      }
+
+      .drawer-close {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        border: none;
+        background: transparent;
+        color: var(--muted);
+        font-size: 22px;
+        cursor: pointer;
+      }
+
+      .drawer-close:hover {
+        background: var(--blush);
+        color: var(--plum);
+      }
+
+      .drawer-body {
+        flex: 1;
+        overflow-y: auto;
+        padding: 16px 20px;
+      }
+
+      .drawer-foot {
+        border-top: 1px solid var(--border);
+        background: var(--cream);
+        padding: 16px 20px;
+      }
+
+      .cart-item {
+        display: flex;
+        gap: 12px;
+        padding: 14px 0;
+        border-bottom: 1px solid #f1e6eb;
+      }
+
+      .cart-item:last-child {
+        border-bottom: none;
+      }
+
+      .cart-thumb {
+        width: 76px;
+        height: 76px;
+        border-radius: 12px;
+        overflow: hidden;
+        border: 1px solid var(--border);
+        flex-shrink: 0;
+        background: #f9f3ef;
+      }
+
+      .cart-thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .qty-control {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        border: 1px solid var(--border);
+        background: var(--cream);
+        border-radius: 9px;
+        padding: 2px;
+      }
+
+      .qty-btn {
+        width: 28px;
+        height: 28px;
+        border-radius: 7px;
+        border: none;
+        background: transparent;
+        color: var(--plum);
+        font-size: 16px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .qty-btn:hover {
+        background: #fff;
+      }
+
+      .field {
+        margin-bottom: 14px;
+      }
+
+      .field label {
+        display: block;
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--plum);
+        margin-bottom: 6px;
+      }
+
+      .field input,
+      .field select,
+      .field textarea {
+        width: 100%;
+        padding: 10px 12px;
+        border-radius: 11px;
+        border: 1px solid var(--border);
+        background: #fff;
+        color: var(--ink);
+        font-size: 14px;
+      }
+
+      .field input:focus,
+      .field select:focus,
+      .field textarea:focus {
+        outline: none;
+        border-color: var(--pink);
+        box-shadow: 0 0 0 3px rgba(228, 30, 123, 0.14);
+      }
+
+      .gps-btn {
+        width: 100%;
+        min-height: 42px;
+        border-radius: 11px;
+        border: 1px solid var(--border-strong);
+        background: var(--cream);
+        color: var(--plum);
+        font-size: 12px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .gps-btn:hover {
+        background: var(--blush);
+      }
+
+      .gps-saved {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 10px 12px;
+        border-radius: 11px;
+        border: 1px solid #cbe6d7;
+        background: var(--green-soft);
+        color: #1d6a40;
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      .discount-box {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 12px;
+        border-radius: 12px;
+        border: 1px solid #f0d9c8;
+        background: #fcf4ee;
+        margin-bottom: 14px;
+      }
+
+      .discount-btn {
+        flex-shrink: 0;
+        border: none;
+        border-radius: 9px;
+        padding: 8px 12px;
+        background: var(--caramel);
+        color: #fff;
+        font-size: 12px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .discount-btn.active {
+        background: #fff;
+        color: var(--muted);
+        border: 1px solid var(--border-strong);
+      }
+
+      .summary-box {
+        border: 1px solid var(--border);
+        background: var(--cream);
+        border-radius: 14px;
+        padding: 14px;
+        margin-bottom: 14px;
+      }
+
+      .summary-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        font-size: 14px;
+        margin-bottom: 7px;
+      }
+
+      .summary-total {
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid var(--border);
+        display: flex;
+        justify-content: space-between;
+        font-family: var(--font-display);
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--plum);
+      }
+
+      .summary-total .amount {
+        color: var(--pink);
+      }
+
+      .disclaimer {
+        margin-top: 12px;
+        padding: 10px 12px;
+        border-radius: 11px;
+        background: rgba(252, 236, 243, 0.78);
+        color: #5f2843;
+        font-size: 12px;
+        line-height: 1.7;
+      }
+
+      .error-banner {
+        margin-top: 12px;
+        padding: 10px 12px;
+        border-radius: 11px;
+        border: 1px solid #f2c3d6;
+        background: #fff4f8;
+        color: #b4145c;
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      .btn-wa-submit {
+        width: 100%;
+        min-height: 46px;
+        border: none;
+        border-radius: 12px;
+        background: var(--green);
+        color: #fff;
+        font-size: 14px;
+        font-weight: 700;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        cursor: pointer;
+      }
+
+      .btn-wa-submit:hover {
+        background: var(--green-dark);
+      }
+
+      .btn-secondary {
+        width: 100%;
+        min-height: 42px;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        background: #fff;
+        color: var(--plum);
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" id="headerBrand">
+          <!-- لاستبدال الشعار بصورة: ضع رابط الصورة في المتغير LOGO_URL داخل السكربت -->
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="48" height="48" rx="14" fill="#FCECF3" />
+            <circle cx="15.5" cy="17.5" r="5" fill="#C48A5A" />
+            <circle cx="15.5" cy="17.5" r="2.6" fill="#E8C1A0" />
+            <circle cx="32.5" cy="17.5" r="5" fill="#C48A5A" />
+            <circle cx="32.5" cy="17.5" r="2.6" fill="#E8C1A0" />
+            <circle cx="24" cy="25.5" r="11.5" fill="#C48A5A" />
+            <ellipse cx="24" cy="29" rx="5.2" ry="4" fill="#F6DFCA" />
+            <circle cx="19.8" cy="23.5" r="1.5" fill="#4F1331" />
+            <circle cx="28.2" cy="23.5" r="1.5" fill="#4F1331" />
+            <path d="M24 29.2C24 29.2 21.8 27.9 21.8 26.8C21.8 26.2 22.3 25.8 22.9 25.8C23.4 25.8 23.8 26.1 24 26.4C24.2 26.1 24.6 25.8 25.1 25.8C25.7 25.8 26.2 26.2 26.2 26.8C26.2 27.9 24 29.2 24 29.2Z" fill="#E41E7B" />
+            <path d="M22.2 30.8C22.8 31.4 25.2 31.4 25.8 30.8" stroke="#4F1331" stroke-width="1.2" stroke-linecap="round" />
+          </svg>
+          <span class="brand-name">كراميلا ستور</span>
+        </a>
+
+        <nav class="header-nav" aria-label="التنقل الرئيسي">
+          <a href="#catalog">المنتجات</a>
+          <a href="#shipping">سياسة الشحن</a>
+          <a id="navWaLink" href="https://wa.me/201505244249" target="_blank" rel="noopener noreferrer">تواصل معنا</a>
+        </nav>
+
+        <div class="header-actions">
+          <a id="topWaBtn" class="btn-wa-top" href="https://wa.me/201505244249" target="_blank" rel="noopener noreferrer" aria-label="تواصل واتساب سريع">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+            </svg>
+            <span>واتساب</span>
+          </a>
+          <button type="button" id="openCartBtn" class="btn-cart-top" aria-label="فتح سلة الحجز">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+              <path d="M3 6h18" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span class="btn-cart-label">السلة</span>
+            <span class="cart-count tabular" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="hero-kicker">للدباديب والمجّات والهدايا والأدوات المنزلية · Caramella Store</p>
+            <h1 class="hero-title">دباديب ومجّات وهدايا مختارة تفرّح القلب</h1>
+            <p class="hero-desc">
+              تصفّح تشكيلة كراميلا ستور من الدباديب الناعمة، المجّات الأنيقة، ألعاب الأطفال، الهدايا،
+              والأدوات المنزلية — واحجز طلبك مباشرة عبر واتساب مع توصيل سريع داخل مدينة الشروق وجميع المحافظات.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#catalog" class="btn-primary">تصفح المنتجات</a>
+              <a href="#shipping" class="hero-link">سياسة الشحن والحجز</a>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <div class="hero-logo-box" id="heroLogoBox">
+              <svg width="120" height="120" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="48" height="48" rx="14" fill="#FCECF3" />
+                <circle cx="15.5" cy="17.5" r="5" fill="#C48A5A" />
+                <circle cx="15.5" cy="17.5" r="2.6" fill="#E8C1A0" />
+                <circle cx="32.5" cy="17.5" r="5" fill="#C48A5A" />
+                <circle cx="32.5" cy="17.5" r="2.6" fill="#E8C1A0" />
+                <circle cx="24" cy="25.5" r="11.5" fill="#C48A5A" />
+                <ellipse cx="24" cy="29" rx="5.2" ry="4" fill="#F6DFCA" />
+                <circle cx="19.8" cy="23.5" r="1.5" fill="#4F1331" />
+                <circle cx="28.2" cy="23.5" r="1.5" fill="#4F1331" />
+                <path d="M24 29.2C24 29.2 21.8 27.9 21.8 26.8C21.8 26.2 22.3 25.8 22.9 25.8C23.4 25.8 23.8 26.1 24 26.4C24.2 26.1 24.6 25.8 25.1 25.8C25.7 25.8 26.2 26.2 26.2 26.8C26.2 27.9 24 29.2 24 29.2Z" fill="#E41E7B" />
+                <path d="M22.2 30.8C22.8 31.4 25.2 31.4 25.8 30.8" stroke="#4F1331" stroke-width="1.2" stroke-linecap="round" />
+              </svg>
+              <strong class="font-display" style="margin-top:12px;font-size:22px;color:#4f1331;">كراميلا ستور</strong>
+              <span style="margin-top:4px;font-size:13px;color:#6e5560;">Caramella Store</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="catalog" class="catalog-section">
+        <div class="container">
+          <div class="catalog-head">
+            <div>
+              <h2 class="catalog-title">منتجاتنا المتاحة</h2>
+              <p class="catalog-count tabular" id="catalogCount">جاري تحميل المنتجات...</p>
+            </div>
+            <div class="filter-bar" id="filterBar" role="tablist" aria-label="تصفية التصنيفات"></div>
+          </div>
+
+          <div id="catalogContainer"></div>
+        </div>
+      </section>
+
+      <section id="shipping" class="policy-section">
+        <div class="container">
+          <h2 class="catalog-title" style="font-size:22px;">نظام الحجز والشحن</h2>
+          <div class="policy-grid">
+            <div class="policy-card">
+              <h3>الحجز بالطلب (On-Demand)</h3>
+              <p>جميع الطلبات تُحجز عبر الموقع ويتم مراجعة التوافر وتأكيد التفاصيل والتكلفة النهائية مباشرة عبر واتساب قبل الشحن.</p>
+            </div>
+            <div class="policy-card">
+              <h3>التوصيل داخل مدينة الشروق</h3>
+              <p>توصيل مجاني للطلبات فوق 300 ج.م، وأقل من ذلك توصيل رمزي يُحدد عند التأكيد. الدفع عند الاستلام داخل الشروق.</p>
+            </div>
+            <div class="policy-card">
+              <h3>الشحن لباقي المحافظات</h3>
+              <p>يتوفر شحن لجميع المحافظات بأسعار تقديرية حسب المنطقة (قابلة للتغيير حسب الوزن والحجم)، ويتطلب ديبوزيت لتأكيد الحجز.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong class="font-display" style="color:#4f1331;">© <span id="yearNow">2026</span> كراميلا ستور</strong>
+          <span> · جميع الحقوق محفوظة</span>
+        </div>
+        <a id="footerWaLink" href="https://wa.me/201505244249" target="_blank" rel="noopener noreferrer" style="color:#217a4b;font-weight:700;">تواصل عبر واتساب</a>
+      </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="overlay modal-overlay hidden" role="dialog" aria-modal="true">
+      <div class="modal-box" id="modalBox">
+        <button type="button" class="icon-close" id="closeModalBtn" aria-label="إغلاق">×</button>
+        <div class="modal-media" id="modalMedia"></div>
+        <div class="modal-content" id="modalContent"></div>
+      </div>
+    </div>
+
+    <!-- Cart & Checkout Drawer -->
+    <div id="cartOverlay" class="overlay drawer-overlay hidden" role="dialog" aria-modal="true">
+      <aside class="drawer" id="cartDrawer">
+        <div class="drawer-head">
+          <h2 id="drawerTitle">سلة الحجز (0)</h2>
+          <button type="button" class="drawer-close" id="closeCartBtn" aria-label="إغلاق السلة">×</button>
+        </div>
+        <div class="drawer-body" id="drawerBody"></div>
+        <div class="drawer-foot" id="drawerFoot"></div>
+      </aside>
+    </div>
+
+    <script>
+      // ========= إعدادات المتجر القابلة للتعديل بسهولة =========
+      const SHEET_CSV_URL =
+        "https://docs.google.com/spreadsheets/d/e/2PACX-1vR20_lv405lqjF_dgEOjk37ofCyrELvU3lohbXvl0PTJLRWD6O_Aym_vhUKVA5I42aoAJsu-U7-I3H3/pub?output=csv";
+      const SHIPPING_CSV_URL =
+        "https://docs.google.com/spreadsheets/d/e/2PACX-1vR20_lv405lqjF_dgEOjk37ofCyrELvU3lohbXvl0PTJLRWD6O_Aym_vhUKVA5I42aoAJsu-U7-I3H3/pub?gid=1385233050&single=true&output=csv"; // رابط CSV لتاب أسعار الشحن (governorate, price, note)
+      const PROMO_CSV_URL =
+        "https://docs.google.com/spreadsheets/d/e/2PACX-1vR20_lv405lqjF_dgEOjk37ofCyrELvU3lohbXvl0PTJLRWD6O_Aym_vhUKVA5I42aoAJsu-U7-I3H3/pub?gid=709884297&single=true&output=csv"; // رابط CSV لتاب إعدادات الخصم promo (key, value)
+      const WHATSAPP_NUMBER = "201505244249";
+      const ENABLE_DISCOUNT = true;
+      const DISCOUNT_AMOUNT = 25;
+      const DEFAULT_PROMO_CONFIG = {
+        enabled: ENABLE_DISCOUNT,
+        label: "خصم الترحيب",
+        type: "fixed", // fixed | percent
+        value: DISCOUNT_AMOUNT,
+        minOrderAmount: 0
+      };
+      const FREE_SHOROUK_THRESHOLD = 300;
+      const LOGO_URL = ""; // اختياري: ضع رابط صورة اللوجو هنا لاستبدال الشعار الافتراضي في الصفحة
+
+      const FALLBACK_SHIPPING_RATES = [
+        { governorate: "مدينة الشروق", price: 0, note: "مجاني فوق 300 ج.م — الدفع عند الاستلام", group: "داخل مدينة الشروق", isShorouk: true },
+        { governorate: "القاهرة", price: 80, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "القاهرة والجيزة" },
+        { governorate: "الجيزة", price: 80, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "القاهرة والجيزة" },
+        { governorate: "الإسكندرية", price: 95, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "الإسكندرية والدلتا والقناة" },
+        { governorate: "القليوبية", price: 95, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "الإسكندرية والدلتا والقناة" },
+        { governorate: "الشرقية", price: 95, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "الإسكندرية والدلتا والقناة" },
+        { governorate: "الدقهلية", price: 95, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "الإسكندرية والدلتا والقناة" },
+        { governorate: "الغربية", price: 95, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "الإسكندرية والدلتا والقناة" },
+        { governorate: "المنوفية", price: 95, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "الإسكندرية والدلتا والقناة" },
+        { governorate: "كفر الشيخ", price: 95, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "الإسكندرية والدلتا والقناة" },
+        { governorate: "البحيرة", price: 95, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "الإسكندرية والدلتا والقناة" },
+        { governorate: "دمياط", price: 95, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "الإسكندرية والدلتا والقناة" },
+        { governorate: "الإسماعيلية", price: 95, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "الإسكندرية والدلتا والقناة" },
+        { governorate: "بورسعيد", price: 95, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "الإسكندرية والدلتا والقناة" },
+        { governorate: "السويس", price: 95, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "الإسكندرية والدلتا والقناة" },
+        { governorate: "مطروح", price: 95, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "الإسكندرية والدلتا والقناة" },
+        { governorate: "الفيوم", price: 110, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "محافظات الصعيد" },
+        { governorate: "بني سويف", price: 110, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "محافظات الصعيد" },
+        { governorate: "المنيا", price: 110, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "محافظات الصعيد" },
+        { governorate: "أسيوط", price: 110, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "محافظات الصعيد" },
+        { governorate: "سوهاج", price: 110, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "محافظات الصعيد" },
+        { governorate: "قنا", price: 110, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "محافظات الصعيد" },
+        { governorate: "البحر الأحمر", price: 110, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "محافظات الصعيد" },
+        { governorate: "الوادي الجديد", price: 110, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "محافظات الصعيد" },
+        { governorate: "الأقصر", price: 130, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "الأقصر وأسوان" },
+        { governorate: "أسوان", price: 130, note: "يتطلب ديبوزيت لتأكيد الحجز", group: "الأقصر وأسوان" }
+      ];
+
+      const BOOKING_DISCLAIMER =
+        "ملاحظة: الطلب بنظام الحجز، وسيتم مراجعة التوافر وتأكيد سعر الشحن النهائي (لأن أسعار الشحن قابلة للتغيير حسب الوزن والحجم) عبر واتساب. داخل الشروق الدفع عند الاستلام، ولباقي المحافظات يتطلب ديبوزيت لتأكيد الحجز.";
+
+      const CART_KEY = "caramella_store_single_cart_v1";
+
+      // ========= الحالة =========
+      const state = {
+        products: [],
+        shippingRates: FALLBACK_SHIPPING_RATES.slice(),
+        promo: Object.assign({}, DEFAULT_PROMO_CONFIG),
+        category: "الكل",
+        cart: loadCart(),
+        drawerStep: "cart", // cart | checkout | confirmed
+        activeProduct: null,
+        modalQty: 1,
+        form: {
+          name: "",
+          phone: "",
+          address: "",
+          gov: "",
+          note: "",
+          locationUrl: "",
+          discountActive: false,
+          agreed: false,
+          error: ""
+        },
+        confirmedOrder: null
+      };
+
+      // ========= أدوات مساعدة =========
+      function esc(str) {
+        return String(str ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function normalizeDigits(str) {
+        const map = { "٠": "0", "١": "1", "٢": "2", "٣": "3", "٤": "4", "٥": "5", "٦": "6", "٧": "7", "٨": "8", "٩": "9" };
+        return String(str ?? "").replace(/[٠-٩]/g, (d) => map[d] || d);
+      }
+
+      function parseNum(raw) {
+        if (raw == null || raw === "") return null;
+        const cleaned = normalizeDigits(String(raw)).replace(/[,٬\s]/g, "").replace(/[^\d.-]/g, "");
+        if (!cleaned) return null;
+        const n = Number(cleaned);
+        return Number.isFinite(n) ? n : null;
+      }
+
+      function normalizeArabic(s) {
+        return String(s ?? "")
+          .trim()
+          .replace(/[\u064B-\u065F\u0670]/g, "")
+          .replace(/[أإآ]/g, "ا")
+          .replace(/\s+/g, " ");
+      }
+
+      function formatPrice(amount) {
+        const r = Math.round(amount * 100) / 100;
+        return (Number.isInteger(r) ? r.toLocaleString("en-US") : r.toFixed(2)) + " ج.م";
+      }
+
+      function sanitizeImgUrl(raw) {
+        const t = String(raw ?? "").trim();
+        if (!t) return "";
+        if (t.startsWith("/")) return t;
+        try {
+          const u = new URL(t);
+          return u.protocol === "https:" || u.protocol === "http:" ? u.toString() : "";
+        } catch {
+          return "";
+        }
+      }
+
+      function parseCsvRows(rawText) {
+        const text = rawText.replace(/^\uFEFF/, "");
+        const rows = [];
+        let row = [];
+        let field = "";
+        let inQuotes = false;
+
+        for (let i = 0; i < text.length; i++) {
+          const ch = text[i];
+          if (inQuotes) {
+            if (ch === '"') {
+              if (text[i + 1] === '"') {
+                field += '"';
+                i++;
+              } else {
+                inQuotes = false;
+              }
+            } else {
+              field += ch;
+            }
+          } else if (ch === '"') {
+            inQuotes = true;
+          } else if (ch === ",") {
+            row.push(field);
+            field = "";
+          } else if (ch === "\r") {
+            row.push(field);
+            rows.push(row);
+            row = [];
+            field = "";
+            if (text[i + 1] === "\n") i++;
+          } else if (ch === "\n") {
+            row.push(field);
+            rows.push(row);
+            row = [];
+            field = "";
+          } else {
+            field += ch;
+          }
+        }
+        if (field.length > 0 || row.length > 0) {
+          row.push(field);
+          rows.push(row);
+        }
+        return rows.filter((r) => r.some((c) => c.trim() !== ""));
+      }
+
+      function parseCsvObjects(rawText) {
+        const rows = parseCsvRows(rawText);
+        if (rows.length < 2) return [];
+        const headers = rows[0].map((h) => h.trim().toLowerCase());
+        return rows.slice(1).map((vals) => {
+          const obj = {};
+          headers.forEach((h, i) => {
+            if (h) obj[h] = (vals[i] ?? "").trim();
+          });
+          return obj;
+        });
+      }
+
+      async function fetchCsvUtf8(url) {
+        const sep = url.includes("?") ? "&" : "?";
+        const res = await fetch(url + sep + "t=" + Date.now(), { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const buf = await res.arrayBuffer();
+        return new TextDecoder("utf-8").decode(buf);
+      }
+
+      function loadCart() {
+        try {
+          const raw = localStorage.getItem(CART_KEY);
+          const arr = raw ? JSON.parse(raw) : [];
+          return Array.isArray(arr) ? arr.filter((i) => i && i.product && i.quantity > 0) : [];
+        } catch {
+          return [];
+        }
+      }
+
+      function saveCart() {
+        try {
+          localStorage.setItem(CART_KEY, JSON.stringify(state.cart));
+        } catch {}
+        updateCartBadge();
+      }
+
+      function updateCartBadge() {
+        const count = state.cart.reduce((s, i) => s + i.quantity, 0);
+        document.getElementById("cartCount").textContent = String(count);
+      }
+
+      function getSubtotal() {
+        return state.cart.reduce((s, i) => s + i.product.price * i.quantity, 0);
+      }
+
+      function evalShipping(rate, subtotalAfterDiscount) {
+        if (!rate) return { cost: 0, label: "اختر المحافظة لحساب الشحن" };
+        if (rate.isShorouk || rate.governorate.includes("الشروق")) {
+          if (subtotalAfterDiscount > FREE_SHOROUK_THRESHOLD) {
+            return { cost: 0, label: "مجاني (0 ج.م) — دفع عند الاستلام" };
+          }
+          const base = Math.max(0, rate.price);
+          return {
+            cost: base,
+            label: base > 0 ? `${formatPrice(base)} — دفع عند الاستلام` : "توصيل رمزي يُحدد عند التأكيد — دفع عند الاستلام"
+          };
+        }
+        return { cost: Math.max(0, rate.price), label: formatPrice(Math.max(0, rate.price)) };
+      }
+
+      function imageHtml(url, alt) {
+        if (!url) {
+          return `<div class="media-fallback"><span>${esc(alt)}</span></div>`;
+        }
+        return `<img src="${esc(url)}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;media-fallback&quot;><span>${esc(alt)}</span></div>'" />`;
+      }
+
+      // ========= تحميل البيانات =========
+      async function initData() {
+        const container = document.getElementById("catalogContainer");
+        container.innerHTML = `<div class="state-box"><h3>جاري تحميل المنتجات...</h3><p>لحظات من فضلك</p></div>`;
+
+        try {
+          const text = await fetchCsvUtf8(SHEET_CSV_URL);
+          const rows = parseCsvObjects(text);
+          state.products = rows
+            .map((r, idx) => {
+              const name = (r.name || "").trim();
+              const price = parseNum(r.price);
+              if (!name || price === null || price < 0) return null;
+              const rawOld = parseNum(r.old_price);
+              const oldPrice = rawOld !== null && rawOld > price ? rawOld : null;
+              const supply = (r.supply_type || "").trim();
+              const normSupply = normalizeArabic(supply);
+              const order = parseNum(r.order);
+              return {
+                id: (r.id || "item-" + (idx + 1)).trim(),
+                name,
+                price,
+                oldPrice,
+                category: (r.category || "متنوع").trim() || "متنوع",
+                supplyType: supply,
+                imageUrl: sanitizeImgUrl(r.image_url || ""),
+                description: (r.description || "").trim(),
+                order: order !== null ? order : 10000 + idx,
+                isPaused: normSupply.includes("متوقف") || normSupply.includes("غير متوفر"),
+                isOnDemand: normSupply.includes("حجز بالطلب") || normSupply.includes("بالطلب")
+              };
+            })
+            .filter(Boolean)
+            .sort((a, b) => a.order - b.order);
+
+          if (SHIPPING_CSV_URL.trim()) {
+            try {
+              const shipText = await fetchCsvUtf8(SHIPPING_CSV_URL.trim());
+              const shipRows = parseCsvObjects(shipText)
+                .map((r) => {
+                  const gov = (r.governorate || "").trim();
+                  const price = parseNum(r.price);
+                  if (!gov || price === null || price < 0) return null;
+                  return {
+                    governorate: gov,
+                    price,
+                    note: (r.note || "").trim(),
+                    isShorouk: gov.includes("الشروق")
+                  };
+                })
+                .filter(Boolean);
+              if (shipRows.length > 0) state.shippingRates = shipRows;
+            } catch {}
+          }
+
+          if (PROMO_CSV_URL.trim()) {
+            try {
+              const promoText = await fetchCsvUtf8(PROMO_CSV_URL.trim());
+              const pRows = parseCsvRows(promoText);
+              if (pRows.length > 0) {
+                const first = pRows[0].map((c) => c.trim().toLowerCase());
+                const hasHeader = first.includes("key") && first.includes("value");
+                const kIdx = hasHeader ? first.indexOf("key") : 0;
+                const vIdx = hasHeader ? first.indexOf("value") : 1;
+                const map = {};
+                (hasHeader ? pRows.slice(1) : pRows).forEach((cols) => {
+                  const k = (cols[kIdx] ?? "").trim().toLowerCase();
+                  if (k) map[k] = (cols[vIdx] ?? "").trim();
+                });
+                if (Object.keys(map).length > 0) {
+                  let enabled = DEFAULT_PROMO_CONFIG.enabled;
+                  if (map.discount_enabled !== undefined) {
+                    const ev = map.discount_enabled.trim().toLowerCase();
+                    if (ev === "true") enabled = true;
+                    else if (ev === "false") enabled = false;
+                  }
+                  const rawType = (map.discount_type || "").trim().toLowerCase();
+                  const type = rawType === "percent" ? "percent" : rawType === "fixed" ? "fixed" : DEFAULT_PROMO_CONFIG.type;
+                  const valNum = parseNum(map.discount_value);
+                  const minNum = parseNum(map.min_order_amount);
+                  state.promo = {
+                    enabled,
+                    label: (map.discount_label || "").trim() || DEFAULT_PROMO_CONFIG.label,
+                    type,
+                    value: valNum !== null && valNum >= 0 ? valNum : DEFAULT_PROMO_CONFIG.value,
+                    minOrderAmount: minNum !== null && minNum >= 0 ? minNum : DEFAULT_PROMO_CONFIG.minOrderAmount
+                  };
+                }
+              }
+            } catch {
+              state.promo = Object.assign({}, DEFAULT_PROMO_CONFIG);
+            }
+          } else {
+            state.promo = Object.assign({}, DEFAULT_PROMO_CONFIG);
+          }
+
+          if (!state.form.gov && state.shippingRates.length > 0) {
+            state.form.gov = state.shippingRates[0].governorate;
+          }
+
+          // تحديث أسعار السلة المحفوظة
+          if (state.cart.length > 0 && state.products.length > 0) {
+            const byId = new Map(state.products.map((p) => [p.id, p]));
+            state.cart = state.cart
+              .map((item) => {
+                const latest = byId.get(item.product.id);
+                if (!latest || latest.isPaused) return null;
+                return { product: latest, quantity: item.quantity };
+              })
+              .filter(Boolean);
+            saveCart();
+          }
+
+          renderFilters();
+          renderProducts();
+        } catch {
+          document.getElementById("catalogCount").textContent = "";
+          container.innerHTML = `<div class="state-box"><h3>تعذّر تحميل المنتجات حالياً</h3><p>تأكد من اتصالك بالإنترنت ثم حاول مجدداً.</p><button type="button" class="btn-primary" style="margin-top:16px;" onclick="initData()">إعادة المحاولة</button></div>`;
+        }
+      }
+
+      // ========= رسم الكتالوج والفلاتر =========
+      function renderFilters() {
+        const bar = document.getElementById("filterBar");
+        const cats = ["الكل", ...new Set(state.products.map((p) => p.category))];
+        if (cats.length <= 1) {
+          bar.style.display = "none";
+          return;
+        }
+        bar.style.display = "flex";
+        bar.innerHTML = cats
+          .map(
+            (cat) =>
+              `<button type="button" class="filter-btn ${state.category === cat ? "active" : ""}" data-cat="${esc(cat)}">${esc(cat)}</button>`
+          )
+          .join("");
+        bar.querySelectorAll("button").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            state.category = btn.getAttribute("data-cat") || "الكل";
+            renderFilters();
+            renderProducts();
+          });
+        });
+      }
+
+      function renderProducts() {
+        const list =
+          state.category === "الكل"
+            ? state.products
+            : state.products.filter((p) => p.category === state.category);
+
+        const countEl = document.getElementById("catalogCount");
+        countEl.textContent = list.length === 1 ? "منتج واحد متاح حالياً" : `${list.length} منتجات`;
+
+        const container = document.getElementById("catalogContainer");
+        if (list.length === 0) {
+          container.innerHTML = `<div class="state-box"><h3>لا توجد منتجات في هذا التصنيف حالياً</h3></div>`;
+          return;
+        }
+
+        const gridMod = list.length === 1 ? "single" : list.length === 2 ? "pair" : "";
+        container.innerHTML = `<div class="products-grid ${gridMod}">${list
+          .map((p) => {
+            const savings = p.oldPrice !== null && p.oldPrice > p.price ? p.oldPrice - p.price : 0;
+            return `
+              <article class="product-card" data-id="${esc(p.id)}" tabindex="0">
+                <div class="card-media">
+                  ${imageHtml(p.imageUrl, p.name)}
+                  ${p.isPaused ? `<div class="paused-scrim">متوقف مؤقتًا</div>` : ""}
+                </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span>${esc(p.category)}</span>
+                    ${!p.isPaused && p.isOnDemand ? `<span aria-hidden="true">·</span><span class="meta-ondemand">حجز بالطلب</span>` : ""}
+                  </div>
+                  <h3 class="card-title">${esc(p.name)}</h3>
+                  ${p.description ? `<p class="card-desc">${esc(p.description)}</p>` : ""}
+                  <div class="card-bottom">
+                    <div class="price-row tabular">
+                      <span class="price-now">${formatPrice(p.price)}</span>
+                      ${p.oldPrice !== null ? `<span class="price-old">${formatPrice(p.oldPrice)}</span>` : ""}
+                      ${savings > 0 ? `<span class="price-save">وفّر ${formatPrice(savings)}</span>` : ""}
+                    </div>
+                    <button type="button" class="card-add-btn" data-add="${esc(p.id)}" ${p.isPaused ? "disabled" : ""}>
+                      ${p.isPaused ? "غير متوفر حالياً" : "أضف للسلة"}
+                    </button>
+                  </div>
+                </div>
+              </article>
+            `;
+          })
+          .join("")}</div>`;
+
+        container.querySelectorAll(".product-card").forEach((card) => {
+          card.addEventListener("click", () => {
+            const id = card.getAttribute("data-id");
+            const prod = state.products.find((p) => p.id === id);
+            if (prod) openModal(prod);
+          });
+        });
+
+        container.querySelectorAll("[data-add]").forEach((btn) => {
+          btn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const id = btn.getAttribute("data-add");
+            const prod = state.products.find((p) => p.id === id);
+            if (!prod || prod.isPaused) return;
+            addToCart(prod, 1);
+            btn.classList.add("added");
+            btn.textContent = "تمت الإضافة للسلة";
+            setTimeout(() => {
+              btn.classList.remove("added");
+              btn.textContent = "أضف للسلة";
+            }, 1000);
+          });
+        });
+      }
+
+      // ========= نافذة التفاصيل =========
+      function openModal(product) {
+        state.activeProduct = product;
+        state.modalQty = 1;
+        document.getElementById("modalMedia").innerHTML = imageHtml(product.imageUrl, product.name);
+        renderModalContent();
+        document.getElementById("productModal").classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+      }
+
+      function renderModalContent() {
+        const p = state.activeProduct;
+        if (!p) return;
+        const savings = p.oldPrice !== null && p.oldPrice > p.price ? p.oldPrice - p.price : 0;
+        const content = document.getElementById("modalContent");
+        content.innerHTML = `
+          <div class="card-meta">
+            <span>${esc(p.category)}</span>
+            ${p.isPaused ? `<span aria-hidden="true">·</span><strong>متوقف مؤقتًا</strong>` : p.isOnDemand ? `<span aria-hidden="true">·</span><span class="meta-ondemand">حجز بالطلب</span>` : ""}
+          </div>
+          <h2 class="font-display" style="margin-top:8px;font-size:24px;color:#4f1331;">${esc(p.name)}</h2>
+          <div class="price-row tabular" style="margin-top:12px;">
+            <span class="price-now" style="font-size:24px;">${formatPrice(p.price)}</span>
+            ${p.oldPrice !== null ? `<span class="price-old" style="font-size:15px;">${formatPrice(p.oldPrice)}</span>` : ""}
+            ${savings > 0 ? `<span class="price-save">وفّر ${formatPrice(savings)}</span>` : ""}
+          </div>
+          <div style="height:1px;background:#f1e6eb;margin:16px 0;"></div>
+          <p style="font-size:14px;line-height:1.8;color:#5a424d;white-space:pre-line;">${esc(p.description || "تواصل معنا عبر واتساب لأي تفاصيل إضافية.")}</p>
+          <div style="margin-top:auto;padding-top:24px;">
+            ${
+              !p.isPaused
+                ? `<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+                    <span style="font-size:14px;font-weight:700;color:#4f1331;">الكمية</span>
+                    <div class="qty-control">
+                      <button type="button" class="qty-btn" id="mDec">−</button>
+                      <span class="tabular" style="min-width:28px;text-align:center;font-weight:700;">${state.modalQty}</span>
+                      <button type="button" class="qty-btn" id="mInc">+</button>
+                    </div>
+                  </div>`
+                : ""
+            }
+            <button type="button" class="btn-primary" style="width:100%;" id="mAddBtn" ${p.isPaused ? "disabled" : ""}>
+              ${p.isPaused ? "متوقف مؤقتًا" : `أضف للسلة (${formatPrice(p.price * state.modalQty)})`}
+            </button>
+          </div>
+        `;
+        if (!p.isPaused) {
+          document.getElementById("mDec").onclick = () => {
+            state.modalQty = Math.max(1, state.modalQty - 1);
+            renderModalContent();
+          };
+          document.getElementById("mInc").onclick = () => {
+            state.modalQty = Math.min(20, state.modalQty + 1);
+            renderModalContent();
+          };
+          document.getElementById("mAddBtn").onclick = () => {
+            addToCart(p, state.modalQty);
+            closeModal();
+          };
+        }
+      }
+
+      function closeModal() {
+        document.getElementById("productModal").classList.add("hidden");
+        document.body.style.overflow = "";
+        state.activeProduct = null;
+      }
+
+      // ========= السلة وإتمام الحجز =========
+      function addToCart(product, qty) {
+        const existing = state.cart.find((i) => i.product.id === product.id);
+        if (existing) {
+          existing.quantity = Math.min(20, existing.quantity + qty);
+        } else {
+          state.cart.push({ product, quantity: qty });
+        }
+        saveCart();
+      }
+
+      function openCart() {
+        state.drawerStep = "cart";
+        renderDrawer();
+        document.getElementById("cartOverlay").classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeCart() {
+        document.getElementById("cartOverlay").classList.add("hidden");
+        document.body.style.overflow = "";
+        if (state.drawerStep === "confirmed") {
+          state.drawerStep = "cart";
+          state.confirmedOrder = null;
+        }
+      }
+
+      function renderDrawer() {
+        const title = document.getElementById("drawerTitle");
+        const body = document.getElementById("drawerBody");
+        const foot = document.getElementById("drawerFoot");
+        const totalCount = state.cart.reduce((s, i) => s + i.quantity, 0);
+        const rawSubtotal = getSubtotal();
+
+        if (state.drawerStep === "cart") {
+          title.textContent = `سلة الحجز (${totalCount})`;
+          if (state.cart.length === 0) {
+            body.innerHTML = `<div class="state-box" style="border:none;padding-top:64px;"><h3>سلتك فارغة حالياً</h3><p>أضف الدباديب أو المجّات أو الهدايا المفضلة لديك.</p><button type="button" class="btn-primary" style="margin-top:20px;" onclick="closeCart()">تصفح المنتجات</button></div>`;
+            foot.innerHTML = "";
+            return;
+          }
+
+          const rem = Math.max(0, FREE_SHOROUK_THRESHOLD + 1 - rawSubtotal);
+          body.innerHTML = `
+            <div style="padding:10px 12px;border-radius:11px;font-size:12px;margin-bottom:10px;background:${rawSubtotal > FREE_SHOROUK_THRESHOLD ? "#edf8f2;color:#1d6a40;font-weight:600" : "#f7ece3;color:#7d4b26"};">
+              ${
+                rawSubtotal > FREE_SHOROUK_THRESHOLD
+                  ? "طلبك مؤهل للتوصيل المجاني داخل مدينة الشروق (فوق 300 ج.م)."
+                  : `متبقي <strong class="tabular">${formatPrice(rem)}</strong> للحصول على توصيل مجاني داخل مدينة الشروق.`
+              }
+            </div>
+            ${state.cart
+              .map(
+                ({ product, quantity }) => `
+              <div class="cart-item">
+                <div class="cart-thumb">${imageHtml(product.imageUrl, product.name)}</div>
+                <div style="flex:1;min-width:0;display:flex;flex-direction:column;">
+                  <div style="display:flex;justify-content:space-between;gap:8px;">
+                    <strong class="font-display" style="font-size:14px;color:#4f1331;">${esc(product.name)}</strong>
+                    <button type="button" data-rm="${esc(product.id)}" style="border:none;background:none;color:#8d7680;cursor:pointer;font-size:13px;">حذف</button>
+                  </div>
+                  <span class="tabular" style="font-size:12px;color:#6e5560;margin-top:2px;">${formatPrice(product.price)} للقطعة</span>
+                  <div style="margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;align-items:center;">
+                    <div class="qty-control">
+                      <button type="button" class="qty-btn" data-dec="${esc(product.id)}">−</button>
+                      <span class="tabular" style="min-width:24px;text-align:center;font-size:13px;font-weight:700;">${quantity}</span>
+                      <button type="button" class="qty-btn" data-inc="${esc(product.id)}">+</button>
+                    </div>
+                    <strong class="font-display tabular" style="color:#e41e7b;font-size:14px;">${formatPrice(product.price * quantity)}</strong>
+                  </div>
+                </div>
+              </div>
+            `
+              )
+              .join("")}
+          `;
+
+          foot.innerHTML = `
+            <div style="display:flex;justify-content:space-between;margin-bottom:12px;">
+              <span style="font-size:14px;color:#6e5560;">إجمالي المنتجات</span>
+              <strong class="font-display tabular" style="font-size:18px;color:#4f1331;">${formatPrice(rawSubtotal)}</strong>
+            </div>
+            <button type="button" class="btn-primary" style="width:100%;" id="goCheckoutBtn">متابعة إتمام الحجز</button>
+          `;
+
+          body.querySelectorAll("[data-inc]").forEach((b) =>
+            b.addEventListener("click", () => {
+              const item = state.cart.find((i) => i.product.id === b.getAttribute("data-inc"));
+              if (item) item.quantity = Math.min(20, item.quantity + 1);
+              saveCart();
+              renderDrawer();
+            })
+          );
+          body.querySelectorAll("[data-dec]").forEach((b) =>
+            b.addEventListener("click", () => {
+              const id = b.getAttribute("data-dec");
+              state.cart = state.cart
+                .map((i) => (i.product.id === id ? { product: i.product, quantity: i.quantity - 1 } : i))
+                .filter((i) => i.quantity > 0);
+              saveCart();
+              renderDrawer();
+            })
+          );
+          body.querySelectorAll("[data-rm]").forEach((b) =>
+            b.addEventListener("click", () => {
+              const id = b.getAttribute("data-rm");
+              state.cart = state.cart.filter((i) => i.product.id !== id);
+              saveCart();
+              renderDrawer();
+            })
+          );
+          document.getElementById("goCheckoutBtn").onclick = () => {
+            state.drawerStep = "checkout";
+            state.form.error = "";
+            renderDrawer();
+          };
+          return;
+        }
+
+        if (state.drawerStep === "checkout") {
+          title.textContent = "بيانات إتمام الحجز";
+          const promo = state.promo || DEFAULT_PROMO_CONFIG;
+          const isPromoVisible = promo.enabled && promo.value > 0;
+          const meetsMin = promo.minOrderAmount <= 0 || rawSubtotal >= promo.minOrderAmount;
+          const missingMin = Math.max(0, promo.minOrderAmount - rawSubtotal);
+          let discount = 0;
+          if (isPromoVisible && meetsMin && state.form.discountActive) {
+            if (promo.type === "percent") {
+              const pct = Math.min(100, Math.max(0, promo.value));
+              discount = Math.round(rawSubtotal * (pct / 100) * 100) / 100;
+            } else {
+              discount = Math.min(rawSubtotal, Math.max(0, promo.value));
+            }
+          }
+          const promoValueLabel =
+            promo.type === "percent"
+              ? `${Number.isInteger(Math.min(100, Math.max(0, promo.value))) ? Math.min(100, Math.max(0, promo.value)) : Math.min(100, Math.max(0, promo.value)).toFixed(1)}%`
+              : formatPrice(Math.max(0, promo.value));
+          const afterDiscount = Math.max(0, rawSubtotal - discount);
+          const rate = state.shippingRates.find((r) => r.governorate === state.form.gov) || state.shippingRates[0];
+          const ship = evalShipping(rate, afterDiscount);
+          const finalTotal = afterDiscount + ship.cost;
+          const isShoroukSelected = Boolean(rate && (rate.isShorouk || rate.governorate.includes("الشروق")));
+          const displayShipNote =
+            (rate && rate.note ? rate.note.trim() : "") ||
+            (isShoroukSelected ? "دفع عند الاستلام داخل مدينة الشروق." : "يتطلب ديبوزيت لتأكيد الحجز لباقي المحافظات.");
+
+          // تجميع المحافظات
+          const groups = new Map();
+          state.shippingRates.forEach((r) => {
+            const g = r.group || "";
+            if (!groups.has(g)) groups.set(g, []);
+            groups.get(g).push(r);
+          });
+          let optionsHtml = "";
+          groups.forEach((arr, gName) => {
+            const opts = arr
+              .map((r) => {
+                const label =
+                  r.isShorouk || r.governorate.includes("الشروق")
+                    ? afterDiscount > FREE_SHOROUK_THRESHOLD
+                      ? "مجاني (0 ج.م) — دفع عند الاستلام"
+                      : r.price > 0
+                        ? `${formatPrice(r.price)} — دفع عند الاستلام`
+                        : "توصيل رمزي يُحدد عند التأكيد"
+                    : formatPrice(r.price);
+                return `<option value="${esc(r.governorate)}" ${r.governorate === state.form.gov ? "selected" : ""}>${esc(r.governorate)} — ${label}</option>`;
+              })
+              .join("");
+            optionsHtml += gName ? `<optgroup label="${esc(gName)}">${opts}</optgroup>` : opts;
+          });
+
+          body.innerHTML = `
+            <button type="button" id="backToCartBtn" style="border:none;background:none;color:#e41e7b;font-size:13px;font-weight:700;cursor:pointer;margin-bottom:14px;padding:0;">→ العودة إلى السلة</button>
+            <div class="field">
+              <label for="fName">الاسم بالكامل <span style="color:#e41e7b;">*</span></label>
+              <input id="fName" type="text" value="${esc(state.form.name)}" placeholder="مثال: سارة أحمد" />
+            </div>
+            <div class="field">
+              <label for="fPhone">رقم الهاتف / الواتساب <span style="color:#e41e7b;">*</span></label>
+              <input id="fPhone" type="tel" dir="ltr" style="text-align:right;" value="${esc(state.form.phone)}" placeholder="01xxxxxxxxx" />
+            </div>
+            <div class="field">
+              <label for="fGov">المحافظة / المنطقة <span style="color:#e41e7b;">*</span></label>
+              <select id="fGov">${optionsHtml}</select>
+              <div style="font-size:12px;color:#6e5560;margin-top:5px;">${esc(displayShipNote)}</div>
+            </div>
+            <div class="field">
+              <label for="fAddr">العنوان بالتفصيل <span style="color:#e41e7b;">*</span></label>
+              <textarea id="fAddr" rows="2" placeholder="المنطقة / الحي / الشارع / علامة مميزة">${esc(state.form.address)}</textarea>
+            </div>
+            <div class="field">
+              ${
+                state.form.locationUrl
+                  ? `<div class="gps-saved">
+                      <a href="${esc(state.form.locationUrl)}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">تم حفظ موقعك على خرائط Google</a>
+                      <button type="button" id="clearGpsBtn" style="border:none;background:none;color:#6e5560;cursor:pointer;font-weight:700;">إزالة</button>
+                    </div>`
+                  : `<button type="button" class="gps-btn" id="gpsBtn">تحديد موقعي على الخريطة (GPS) — اختياري</button>`
+              }
+            </div>
+            <div class="field">
+              <label for="fNote">مقاس / لون / ملاحظة (اختياري)</label>
+              <input id="fNote" type="text" value="${esc(state.form.note)}" placeholder="مثال: تغليف هدية أو لون معين" />
+            </div>
+            ${
+              isPromoVisible
+                ? `<div class="discount-box">
+                    <div>
+                      <strong style="font-size:13px;color:#7d4b26;">${esc(promo.label)} (${esc(promoValueLabel)})</strong>
+                      <div class="tabular" style="font-size:12px;margin-top:3px;color:${!meetsMin ? "#8e6242" : state.form.discountActive && discount > 0 ? "#1d6a40" : "#8e6242"};">
+                        ${
+                          !meetsMin
+                            ? `أضف ${formatPrice(missingMin)} للاستفادة من الخصم (الحد الأدنى ${formatPrice(promo.minOrderAmount)}).`
+                            : state.form.discountActive && discount > 0
+                              ? `قبل الخصم: <span style="text-decoration:line-through;">${formatPrice(rawSubtotal)}</span> ← بعد الخصم: <strong>${formatPrice(afterDiscount)}</strong>`
+                              : `اضغط لتطبيق ${esc(promo.label)} على إجمالي المنتجات.`
+                        }
+                      </div>
+                    </div>
+                    <button type="button" class="discount-btn ${state.form.discountActive && meetsMin ? "active" : ""}" id="toggleDiscountBtn" ${!meetsMin ? "disabled style='opacity:0.6;cursor:not-allowed;'" : ""}>
+                      ${!meetsMin ? "غير مؤهل بعد" : state.form.discountActive ? "إلغاء الخصم" : "أضف الخصم الآن"}
+                    </button>
+                  </div>`
+                : ""
+            }
+            <div class="summary-box">
+              <div class="summary-row">
+                <span>إجمالي المنتجات</span>
+                <span class="tabular" style="${discount > 0 ? "text-decoration:line-through;color:#8d7680;" : "font-weight:600;"}">${formatPrice(rawSubtotal)}</span>
+              </div>
+              ${
+                discount > 0
+                  ? `<div class="summary-row" style="color:#1d6a40;">
+                      <span>${esc(promo.label)}</span>
+                      <span class="tabular" style="font-weight:600;">-${formatPrice(discount)}</span>
+                    </div>
+                    <div class="summary-row">
+                      <span>المنتجات بعد الخصم</span>
+                      <span class="tabular" style="font-weight:600;">${formatPrice(afterDiscount)}</span>
+                    </div>`
+                  : ""
+              }
+              <div class="summary-row">
+                <span>الشحن التقديري (${esc(rate ? rate.governorate : "")})</span>
+                <span class="tabular" style="font-weight:600;font-size:13px;">${esc(ship.label)}</span>
+              </div>
+              <div class="summary-total">
+                <span>الإجمالي النهائي</span>
+                <span class="amount tabular">${formatPrice(finalTotal)}</span>
+              </div>
+            </div>
+            <label style="display:flex;align-items:flex-start;gap:8px;font-size:12px;line-height:1.65;color:#4f1331;cursor:pointer;">
+              <input type="checkbox" id="fAgree" ${state.form.agreed ? "checked" : ""} style="margin-top:4px;accent-color:#e41e7b;" />
+              <span>أوافق على نظام الحجز بالطلب، وأن الدفع عند الاستلام داخل مدينة الشروق ولباقي المحافظات يتطلب ديبوزيت لتأكيد الحجز.</span>
+            </label>
+            <p class="disclaimer">${esc(BOOKING_DISCLAIMER)}</p>
+            ${state.form.error ? `<div class="error-banner">${esc(state.form.error)}</div>` : ""}
+          `;
+
+          foot.innerHTML = `<button type="button" class="btn-wa-submit" id="submitOrderBtn">تأكيد الحجز على واتساب</button>`;
+
+          document.getElementById("backToCartBtn").onclick = () => {
+            state.drawerStep = "cart";
+            renderDrawer();
+          };
+          document.getElementById("fName").oninput = (e) => (state.form.name = e.target.value);
+          document.getElementById("fPhone").oninput = (e) => (state.form.phone = e.target.value);
+          document.getElementById("fAddr").oninput = (e) => (state.form.address = e.target.value);
+          document.getElementById("fNote").oninput = (e) => (state.form.note = e.target.value);
+          document.getElementById("fAgree").onchange = (e) => (state.form.agreed = e.target.checked);
+          document.getElementById("fGov").onchange = (e) => {
+            state.form.gov = e.target.value;
+            renderDrawer();
+          };
+
+          const gpsBtn = document.getElementById("gpsBtn");
+          if (gpsBtn) {
+            gpsBtn.onclick = () => {
+              if (!navigator.geolocation) {
+                state.form.error = "المتصفح الحالي لا يدعم تحديد الموقع تلقائياً.";
+                renderDrawer();
+                return;
+              }
+              gpsBtn.textContent = "جاري تحديد الموقع...";
+              navigator.geolocation.getCurrentPosition(
+                (pos) => {
+                  state.form.locationUrl = `https://maps.google.com/?q=${pos.coords.latitude.toFixed(6)},${pos.coords.longitude.toFixed(6)}`;
+                  state.form.error = "";
+                  renderDrawer();
+                },
+                () => {
+                  state.form.error = "تعذّر تحديد الموقع حالياً. يمكنك إكمال الطلب بكتابة العنوان بالتفصيل.";
+                  renderDrawer();
+                },
+                { enableHighAccuracy: true, timeout: 10000 }
+              );
+            };
+          }
+          const clearGpsBtn = document.getElementById("clearGpsBtn");
+          if (clearGpsBtn) {
+            clearGpsBtn.onclick = () => {
+              state.form.locationUrl = "";
+              renderDrawer();
+            };
+          }
+
+          const toggleDiscountBtn = document.getElementById("toggleDiscountBtn");
+          if (toggleDiscountBtn) {
+            toggleDiscountBtn.onclick = () => {
+              state.form.discountActive = !state.form.discountActive;
+              renderDrawer();
+            };
+          }
+
+          document.getElementById("submitOrderBtn").onclick = () => {
+            const name = state.form.name.trim();
+            const phone = normalizeDigits(state.form.phone.trim());
+            const address = state.form.address.trim();
+
+            if (name.length < 2) {
+              state.form.error = "يرجى إدخال الاسم بالكامل.";
+              return renderDrawer();
+            }
+            if (phone.replace(/\D/g, "").length < 8) {
+              state.form.error = "يرجى إدخال رقم هاتف أو واتساب صحيح.";
+              return renderDrawer();
+            }
+            if (address.length < 5) {
+              state.form.error = "يرجى كتابة العنوان بالتفصيل.";
+              return renderDrawer();
+            }
+            if (!state.form.agreed) {
+              state.form.error = "يرجى الموافقة على نظام الحجز بالطلب وقواعد الديبوزيت للمحافظات.";
+              return renderDrawer();
+            }
+
+            const orderCode = "CR-" + Math.floor(100 + Math.random() * 900);
+            const lines = [
+              "طلب حجز جديد — كراميلا ستور",
+              `رقم الطلب: ${orderCode}`,
+              "",
+              `الاسم: ${name}`,
+              `الهاتف: ${phone}`,
+              `المحافظة: ${rate.governorate}`,
+              `العنوان: ${address}`
+            ];
+            if (state.form.locationUrl) lines.push(`الموقع على الخريطة: ${state.form.locationUrl}`);
+            lines.push("", "الأصناف المطلوبة:");
+            state.cart.forEach((item, idx) => {
+              lines.push(`${idx + 1}) ${item.product.name} × ${item.quantity} = ${formatPrice(item.product.price * item.quantity)}`);
+            });
+            lines.push("", `إجمالي المنتجات: ${formatPrice(rawSubtotal)}`);
+            if (discount > 0) lines.push(`${promo.label}: -${formatPrice(discount)}`);
+            lines.push(`الشحن التقديري (${rate.governorate}): ${ship.label}`);
+            if (displayShipNote) lines.push(`ملاحظة الشحن: ${displayShipNote}`);
+            lines.push(`الإجمالي النهائي: ${formatPrice(finalTotal)}`);
+            if (state.form.note.trim()) lines.push("", `ملاحظة: ${state.form.note.trim()}`);
+            lines.push("", "* تم الموافقة على نظام الحجز بالطلب وتأكيد التوافر والشحن عبر واتساب.");
+
+            const messageText = lines.join("\n");
+            const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(messageText)}`;
+
+            state.confirmedOrder = { orderCode, messageText, whatsappUrl };
+            state.cart = [];
+            state.form.discountActive = false;
+            state.form.agreed = false;
+            state.form.error = "";
+            saveCart();
+            state.drawerStep = "confirmed";
+            renderDrawer();
+
+            const a = document.createElement("a");
+            a.href = whatsappUrl;
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+          };
+          return;
+        }
+
+        if (state.drawerStep === "confirmed" && state.confirmedOrder) {
+          title.textContent = "تم تجهيز طلبك بنجاح";
+          body.innerHTML = `
+            <div style="text-align:center;padding:48px 10px;">
+              <h3 class="font-display" style="font-size:20px;color:#4f1331;">تم إنشاء رقم طلبك</h3>
+              <p class="font-display tabular" style="margin-top:8px;font-size:26px;font-weight:700;color:#e41e7b;">${esc(state.confirmedOrder.orderCode)}</p>
+              <p style="margin-top:14px;font-size:14px;line-height:1.75;color:#6e5560;">
+                إذا لم يُفتح واتساب تلقائياً، اضغط الزر بالأسفل لإرسال رسالة الحجز مباشرة إلى فريق كراميلا ستور.
+              </p>
+              <div style="margin-top:24px;display:flex;flex-direction:column;gap:10px;">
+                <a href="${esc(state.confirmedOrder.whatsappUrl)}" target="_blank" rel="noopener noreferrer" class="btn-wa-submit">فتح واتساب وإرسال الطلب</a>
+                <button type="button" class="btn-secondary" id="copyOrderBtn">نسخ تفاصيل الطلب</button>
+                <button type="button" class="btn-secondary" style="border:none;" onclick="closeCart()">العودة إلى المتجر</button>
+              </div>
+            </div>
+          `;
+          foot.innerHTML = "";
+          document.getElementById("copyOrderBtn").onclick = async (e) => {
+            try {
+              await navigator.clipboard.writeText(state.confirmedOrder.messageText);
+              e.target.textContent = "تم نسخ تفاصيل الطلب";
+            } catch {}
+          };
+        }
+      }
+
+      // ========= تهيئة الأحداث =========
+      document.getElementById("yearNow").textContent = String(new Date().getFullYear());
+      const waDirect = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("أهلاً كراميلا ستور، أود الاستفسار عن المنتجات المتاحة وطريقة الحجز.")}`;
+      ["navWaLink", "topWaBtn", "footerWaLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = waDirect;
+      });
+
+      if (LOGO_URL.trim()) {
+        document.getElementById("heroLogoBox").innerHTML = `<img src="${esc(LOGO_URL.trim())}" alt="كراميلا ستور" referrerpolicy="no-referrer" />`;
+      }
+
+      document.getElementById("openCartBtn").onclick = openCart;
+      document.getElementById("closeCartBtn").onclick = closeCart;
+      document.getElementById("cartOverlay").onclick = (e) => {
+        if (e.target.id === "cartOverlay") closeCart();
+      };
+      document.getElementById("closeModalBtn").onclick = closeModal;
+      document.getElementById("productModal").onclick = (e) => {
+        if (e.target.id === "productModal") closeModal();
+      };
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeModal();
+          closeCart();
+        }
+      });
+
+      updateCartBadge();
+      initData();
+    </script>
+  </body>
+</html>
