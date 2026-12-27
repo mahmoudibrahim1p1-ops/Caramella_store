@@ -1,0 +1,6 @@
+{
+  "name": "كراميلا ستور | Caramella Store",
+  "description": "متجر كراميلا ستور للدباديب والمجّات والهدايا وألعاب الأطفال والأدوات المنزلية — تصفح الكتالوج واحجز طلبك بسهولة عبر واتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
